@@ -1,6 +1,6 @@
 {
   "name": "zcode-claude-style",
-  "owner": "zcode-claude-style",
+  "owner": "chenzh0714777-cmd",
   "plugins": [
     {
       "name": "zcode-claude-style",
@@ -10,9 +10,9 @@
         "zh-CN": "dsh-claude-style 的 ZCode 桌面端适配：六套 OKLCH 配色卡（Claude / DeepSeek / 羊皮纸 / 森林 / 暮色 / 蔷薇）、衬线标题、Deepy 八态鲸鱼、动效层、侧栏设置页。"
       },
       "version": "1.0.0",
-      "author": "zcode-claude-style",
+      "author": "chenzh0714777-cmd",
       "license": "MIT",
-      "homepage": "https://github.com/Nwflower/dsh-claude-style",
+      "homepage": "https://github.com/chenzh0714777-cmd/zcode-claude-style",
       "keywords": [
         "theme",
         "claude-code",
@@ -23,5 +23,6 @@
       "source": "./"
     }
   ],
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "homepage": "https://github.com/chenzh0714777-cmd/zcode-claude-style"
 }
