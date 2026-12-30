@@ -6,6 +6,18 @@
 
 这是一个完整的 ZCode 插件包（含 Skill、`/claude-style` 命令和常驻 MCP host），也可以只用 CLI 驱动。
 
+## 预览
+
+> 截图中首页问候名使用示例名 `Ada`，其余界面均为实际运行画面（左侧侧栏已裁掉，不包含个人会话信息）。
+
+| 编程首页（studio）：问候 + 真实用量面板 + 热力图 | 悬停像素气泡（今日 Token 与角色状态） |
+| --- | --- |
+| ![编程首页与用量面板](docs/screenshots/home-studio.png) | ![悬停像素气泡](docs/screenshots/mascot-bubble.png) |
+
+| 外观设置页（六标签分段控件） | 吉祥物三角色、悬停气泡开关与配色卡 |
+| --- | --- |
+| ![外观设置页](docs/screenshots/settings-appearance.png) | ![吉祥物与配色卡](docs/screenshots/settings-mascot.png) |
+
 ## 特性
 
 ### 1. 配色卡与品牌模型（按上游源码模型）
@@ -88,7 +100,7 @@ node scripts/verify.mjs
 ## 配置与数据位置
 - 页面内的外观选择持久化在渲染进程 `localStorage`（键 `zds:state`）。无参 `node src/cli.mjs apply` 保留这些偏好；带显式参数的 `apply` 或 MCP `apply` 会覆盖对应项。
 - CLI/常驻进程的配置文件、日志保存在插件数据目录（`${ZCODE_PLUGIN_DATA}`，独立运行时默认 `~/.zcode/cli/plugins/data/zcode-claude-style`）。
-- **隐私**：全部处理在本机完成。用量统计仅以只读方式读取本机 `~/.zcode/cli/db/db.sqlite`，不上传、不联网；皮肤运行本身不做任何外部网络请求（仅连接本机 `127.0.0.1` 调试端口）。仓库未附带个人截图，你可以用 `shot` 命令自行截图分享。
+- **隐私**：全部处理在本机完成。用量统计仅以只读方式读取本机 `~/.zcode/cli/db/db.sqlite`，不上传、不联网；皮肤运行本身不做任何外部网络请求（仅连接本机 `127.0.0.1` 调试端口）。文档预览图只保留局部界面，不包含你的会话标题或本地文件路径；你也可以用 `shot` 命令自行截图分享。
 
 ## 工作原理与已知限制
 - 通过 Chrome DevTools Protocol 注入 ZCode 的 Electron 渲染进程，覆盖 CSS 自定义属性并挂载一个小型 DOM 运行时（`window.__zds`）。皮肤随 ZCode 进程存活；装为插件时由常驻 MCP host 在重载/重启后自动补注入。
