@@ -1,0 +1,34 @@
+{
+  "name": "zcode-claude-style",
+  "version": "1.0.0",
+  "description": "dsh-claude-style 的 ZCode 桌面端适配：六套配色卡（Claude / DeepSeek / 羊皮纸 / 森林 / 暮色 / 蔷薇）、OKLCH 色阶、衬线标题、Deepy 八态鲸鱼、暖色动效层、侧栏「Claude 风格」设置页，以及常驻 MCP host（自动补注入）。",
+  "author": {
+    "name": "zcode-claude-style contributors",
+    "url": "https://github.com/Nwflower/dsh-claude-style"
+  },
+  "license": "MIT",
+  "commands": "commands",
+  "skills": "skills",
+  "category": "themes",
+  "homepage": "https://github.com/Nwflower/dsh-claude-style",
+  "keywords": [
+    "theme",
+    "claude-code",
+    "appearance",
+    "serif",
+    "dsh-claude-style",
+    "desktop"
+  ],
+  "mcpServers": {
+    "zcode-claude-style": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/src/mcp/server.mjs"
+      ],
+      "env": {
+        "ZDS_DATA_DIR": "${ZCODE_PLUGIN_DATA}",
+        "NODE_NO_WARNINGS": "1"
+      }
+    }
+  }
+}

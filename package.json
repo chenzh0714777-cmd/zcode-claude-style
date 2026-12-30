@@ -1,0 +1,47 @@
+{
+  "name": "zcode-claude-style",
+  "version": "1.0.0",
+  "description": "dsh-claude-style ported to the ZCode desktop client — six OKLCH colour cards, serif display headings, Deepy whale mascot, motion layer, sidebar settings page.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/chenzh0714777-cmd/zcode-claude-style#readme",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "zcode-claude-style": "src/cli.mjs"
+  },
+  "scripts": {
+    "apply": "node src/cli.mjs apply",
+    "launch": "node src/cli.mjs launch",
+    "status": "node src/cli.mjs status",
+    "reset": "node src/cli.mjs reset",
+    "shot": "node src/cli.mjs shot --out shot.png",
+    "verify": "node scripts/verify.mjs"
+  },
+  "keywords": [
+    "zcode",
+    "zcode-plugin",
+    "theme",
+    "claude-code",
+    "desktop-theme",
+    "dsh-claude-style",
+    "cdp"
+  ],
+  "files": [
+    "src",
+    "assets",
+    "commands",
+    "skills",
+    "scripts/verify.mjs",
+    ".zcode-plugin",
+    "marketplace.json",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chenzh0714777-cmd/zcode-claude-style.git"
+  }
+}

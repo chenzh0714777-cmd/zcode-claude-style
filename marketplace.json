@@ -1,0 +1,27 @@
+{
+  "name": "zcode-claude-style",
+  "owner": "zcode-claude-style",
+  "plugins": [
+    {
+      "name": "zcode-claude-style",
+      "description": "dsh-claude-style ported to the ZCode desktop client: six OKLCH colour cards (Claude / DeepSeek / parchment / forest / dusk / rose), serif display headings, Deepy whale mascot, motion layer, sidebar settings page.",
+      "description_i18n": {
+        "en": "dsh-claude-style ported to the ZCode desktop client: six OKLCH colour cards, serif display headings, Deepy whale mascot, motion layer, sidebar settings page.",
+        "zh-CN": "dsh-claude-style 的 ZCode 桌面端适配：六套 OKLCH 配色卡（Claude / DeepSeek / 羊皮纸 / 森林 / 暮色 / 蔷薇）、衬线标题、Deepy 八态鲸鱼、动效层、侧栏设置页。"
+      },
+      "version": "1.0.0",
+      "author": "zcode-claude-style",
+      "license": "MIT",
+      "homepage": "https://github.com/Nwflower/dsh-claude-style",
+      "keywords": [
+        "theme",
+        "claude-code",
+        "appearance",
+        "serif",
+        "dsh-claude-style"
+      ],
+      "source": "./"
+    }
+  ],
+  "version": "1.0.0"
+}

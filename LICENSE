@@ -1,0 +1,48 @@
+MIT License
+
+Copyright (c) 2026 zcode-claude-style contributors
+Portions derived from dsh-claude-style, Copyright (c) Nwflower and contributors.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Third-party asset notices (NOT covered by the MIT license above):
+
+Font files notice:
+- `assets/fonts/InterVariable.woff2`, `assets/fonts/NotoSerifVariable.woff2` and
+  `assets/fonts/JetBrainsMonoVariable.woff2` are distributed under the SIL Open
+  Font License 1.1 (`assets/fonts/OFL.txt`). They may be redistributed under OFL terms.
+
+Crab artwork notice:
+- The pixel crab (Clawd) is a character of Anthropic, and all rights in that character
+  remain with Anthropic. Sheets under `assets/mascot/crab/` are ported from
+  `dsh-claude-style` (laptop animation frames derive from Claude Code's own
+  animation; remaining sheets were drawn by upstream `scripts/art/draw-crab.py`
+  after that character). These artwork files are **not** covered by the MIT license
+  above. This is an unofficial fan work, not affiliated with or endorsed by Anthropic.
+
+Deepy artwork notice:
+- Deepy pixel whale GIFs under `assets/mascot/` come from the theme pack drawn by
+  calmly-eating-bugs (`@wp3171216237`) and were shipped by upstream
+  `dsh-claude-style` with the author's permission. Please credit the artist.
+
+Brand marks notice:
+- Claude / Anthropic and DeepSeek marks and wordmarks remain trademarks of their
+  respective owners and are used here solely to indicate theme compatibility.

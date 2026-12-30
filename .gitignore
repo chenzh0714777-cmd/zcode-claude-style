@@ -1,0 +1,6 @@
+node_modules/
+out/
+shot.png
+*.log
+config.json
+.DS_Store
